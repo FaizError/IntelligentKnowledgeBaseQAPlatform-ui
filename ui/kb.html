@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>知识库管理 — 智能知识库问答平台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <div class="logo"><div class="mark">🧠</div>智能知识库问答</div>
+    <div class="header-right">
+      <div class="avatar" style="width:32px;height:32px;border-radius:50%;background:var(--primary-100);color:var(--primary-700);display:flex;align-items:center;justify-content:center;font-weight:600;">张</div>
+    </div>
+  </header>
+  <div class="app-body">
+    <aside class="sidebar">
+      <div class="menu">
+        <div class="menu-label">导航</div>
+        <div class="menu-item">💬 对话</div>
+        <div class="menu-item active">📚 知识库管理</div>
+        <div class="menu-label" style="margin-top:16px;">管理后台</div>
+        <div class="menu-item">📊 监控大盘</div>
+        <div class="menu-item">⚙️ 模型配置</div>
+        <div class="menu-item">📝 Prompt 管理</div>
+        <div class="menu-item">📋 调用日志</div>
+      </div>
+    </aside>
+    <main class="main">
+      <div class="page-title">知识库管理</div>
+      <div class="page-sub">上传文档，系统将自动解析、分块并建立向量索引</div>
+
+      <div class="toolbar">
+        <button class="btn btn-primary">＋ 上传文档</button>
+        <button class="btn btn-secondary">🔄 刷新</button>
+        <div class="spacer"></div>
+        <div class="search">
+          <span class="icon">🔍</span>
+          <input class="input" type="text" placeholder="搜索文件名...">
+        </div>
+        <select><option>全部状态</option><option>已完成</option><option>处理中</option><option>失败</option></select>
+      </div>
+
+      <div class="card">
+        <table class="table">
+          <thead>
+            <tr><th style="width:40px;">☐</th><th>文件名</th><th>类型</th><th>状态</th><th>大小</th><th>分块数</th><th>上传时间</th><th style="width:120px;">操作</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="checkbox"></td><td>📄 员工手册.pdf</td><td>PDF</td>
+              <td><span class="tag tag-success"><span class="dot"></span>已完成</span></td>
+              <td>2.3 MB</td><td>48</td><td>2026-12-01 10:23</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">详情</a></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox"></td><td>📄 产品白皮书.docx</td><td>Word</td>
+              <td><span class="tag tag-processing"><span class="dot"></span>处理中</span></td>
+              <td>1.1 MB</td><td>—</td><td>2026-12-05 14:02</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">详情</a></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox"></td><td>📄 技术文档.md</td><td>MD</td>
+              <td><span class="tag tag-failed"><span class="dot"></span>失败</span></td>
+              <td>18 KB</td><td>—</td><td>2026-12-06 09:41</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">重试</a></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox"></td><td>📄 会议纪要.txt</td><td>TXT</td>
+              <td><span class="tag tag-success"><span class="dot"></span>已完成</span></td>
+              <td>32 KB</td><td>12</td><td>2026-12-07 16:18</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">详情</a></td>
+            </tr>
+            <tr>
+              <td><input type="checkbox"></td><td>📄 报销制度.pdf</td><td>PDF</td>
+              <td><span class="tag tag-pending"><span class="dot"></span>待处理</span></td>
+              <td>680 KB</td><td>—</td><td>2026-12-08 11:30</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">详情</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="flex" style="justify-content:space-between;margin-top:16px;">
+        <div class="flex">
+          <input type="checkbox"><span class="muted">全选</span>
+          <button class="btn btn-secondary btn-sm" style="color:var(--danger);">批量删除</button>
+        </div>
+        <div class="muted">共 5 条</div>
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>

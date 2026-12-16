@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>对话 — 智能知识库问答平台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <div class="logo"><div class="mark">🧠</div>智能知识库问答</div>
+    <div class="header-right">
+      <select><option>全部知识库</option><option>员工手册</option><option>产品文档</option></select>
+      <select><option>deepseek-chat</option><option>deepseek-reasoner</option></select>
+      <div class="avatar" style="width:32px;height:32px;border-radius:50%;background:var(--primary-100);color:var(--primary-700);display:flex;align-items:center;justify-content:center;font-weight:600;">张</div>
+    </div>
+  </header>
+  <div class="app-body">
+    <aside class="sidebar">
+      <button class="btn-new">＋ 新建对话</button>
+      <div class="session-list">
+        <div class="session-item active">年假政策咨询</div>
+        <div class="session-item">产品白皮书要点整理</div>
+        <div class="session-item">报销流程说明</div>
+        <div class="session-item">技术文档检索</div>
+        <div class="session-item">会议纪要摘要</div>
+      </div>
+    </aside>
+    <main class="chat-main">
+      <div class="chat-messages">
+        <div class="msg user">
+          <div class="avatar">我</div>
+          <div class="bubble">我们公司的年假政策是怎么规定的？</div>
+        </div>
+        <div class="msg ai">
+          <div class="avatar">AI</div>
+          <div class="bubble">根据《员工手册》第三章「休假制度」，年假规定如下：<br><br>
+            ① 累计工作满 1 年不满 10 年，年休假 5 天；<br>
+            ② 累计工作满 10 年不满 20 年，年休假 10 天；<br>
+            ③ 累计工作满 20 年，年休假 15 天。<br><br>
+            年休假一般在当年内安排，可跨一个年度安排。</div>
+        </div>
+        <div class="citation-card">
+          <span>📎 引用：员工手册.pdf · 第 12 页 · 第三章</span>
+          <span class="locate">定位 →</span>
+        </div>
+        <div class="msg user">
+          <div class="avatar">我</div>
+          <div class="bubble">入职第一年的新员工呢？</div>
+        </div>
+        <div class="msg ai">
+          <div class="avatar">AI</div>
+          <div class="bubble">入职第一年的新员工，按当年剩余日历天数折算年休假，折算后不足 1 整天的部分不享受。<span style="display:inline-block;width:2px;height:14px;background:var(--primary-600);vertical-align:-2px;animation:blink 1s infinite;"></span></div>
+        </div>
+      </div>
+      <div class="chat-input-bar">
+        <div class="chat-input-box">
+          <textarea placeholder="输入你的问题...（Enter 发送，Shift+Enter 换行）"></textarea>
+          <button class="btn btn-primary">发送</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<style>@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}</style>
+</body>
+</html>

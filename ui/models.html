@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>模型配置 — 智能知识库问答平台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <div class="logo"><div class="mark">🧠</div>智能知识库问答</div>
+    <div class="header-right">
+      <div class="avatar" style="width:32px;height:32px;border-radius:50%;background:var(--primary-100);color:var(--primary-700);display:flex;align-items:center;justify-content:center;font-weight:600;">张</div>
+    </div>
+  </header>
+  <div class="app-body">
+    <aside class="sidebar">
+      <div class="menu">
+        <div class="menu-label">导航</div>
+        <div class="menu-item">💬 对话</div>
+        <div class="menu-item">📚 知识库管理</div>
+        <div class="menu-label" style="margin-top:16px;">管理后台</div>
+        <div class="menu-item">📊 监控大盘</div>
+        <div class="menu-item active">⚙️ 模型配置</div>
+        <div class="menu-item">📝 Prompt 管理</div>
+        <div class="menu-item">📋 调用日志</div>
+      </div>
+    </aside>
+    <main class="main">
+      <div class="page-title">模型配置</div>
+      <div class="page-sub">管理接入的大模型与路由规则</div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <table class="table">
+          <thead>
+            <tr><th>模型</th><th>用途</th><th>状态</th><th>超时</th><th>温度</th><th style="width:140px;">操作</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>deepseek-chat</b></td><td>日常问答 / 工具调用</td>
+              <td><span class="tag tag-success"><span class="dot"></span>启用</span></td>
+              <td>30s</td><td>0.7</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">编辑</a> <a href="#" style="color:var(--danger);text-decoration:none;">禁用</a></td>
+            </tr>
+            <tr>
+              <td><b>deepseek-reasoner</b></td><td>复杂推理 / 分析</td>
+              <td><span class="tag tag-success"><span class="dot"></span>启用</span></td>
+              <td>120s</td><td>0.6</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">编辑</a> <a href="#" style="color:var(--danger);text-decoration:none;">禁用</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card" style="padding:20px;">
+        <h3 style="font-size:14px;font-weight:600;margin-bottom:16px;">路由规则</h3>
+        <div class="flex" style="gap:24px;flex-wrap:wrap;">
+          <div>
+            <div class="muted" style="font-size:12px;margin-bottom:6px;">默认模型</div>
+            <select style="min-width:200px;"><option>deepseek-chat</option><option>deepseek-reasoner</option></select>
+          </div>
+          <div>
+            <div class="muted" style="font-size:12px;margin-bottom:6px;">复杂问题自动切换</div>
+            <select><option>开启</option><option>关闭</option></select>
+          </div>
+          <div>
+            <div class="muted" style="font-size:12px;margin-bottom:6px;">失败重试次数</div>
+            <input class="input" type="number" value="2" style="width:80px;">
+          </div>
+          <div>
+            <div class="muted" style="font-size:12px;margin-bottom:6px;">熔断失败率阈值</div>
+            <input class="input" type="text" value="50%" style="width:80px;">
+          </div>
+        </div>
+        <div style="margin-top:20px;">
+          <button class="btn btn-primary">保存配置</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>

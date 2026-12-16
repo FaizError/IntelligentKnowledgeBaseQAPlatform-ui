@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Prompt 管理 — 智能知识库问答平台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="app-header">
+    <div class="logo"><div class="mark">🧠</div>智能知识库问答</div>
+    <div class="header-right">
+      <div class="avatar" style="width:32px;height:32px;border-radius:50%;background:var(--primary-100);color:var(--primary-700);display:flex;align-items:center;justify-content:center;font-weight:600;">张</div>
+    </div>
+  </header>
+  <div class="app-body">
+    <aside class="sidebar">
+      <div class="menu">
+        <div class="menu-label">导航</div>
+        <div class="menu-item">💬 对话</div>
+        <div class="menu-item">📚 知识库管理</div>
+        <div class="menu-label" style="margin-top:16px;">管理后台</div>
+        <div class="menu-item">📊 监控大盘</div>
+        <div class="menu-item">⚙️ 模型配置</div>
+        <div class="menu-item active">📝 Prompt 管理</div>
+        <div class="menu-item">📋 调用日志</div>
+      </div>
+    </aside>
+    <main class="main">
+      <div class="page-title">Prompt 管理</div>
+      <div class="page-sub">提示词版本化管理，支持发布与回滚</div>
+
+      <div class="toolbar">
+        <button class="btn btn-primary">＋ 新建 Prompt</button>
+        <div class="spacer"></div>
+      </div>
+
+      <div class="card">
+        <table class="table">
+          <thead>
+            <tr><th>名称</th><th>版本</th><th>状态</th><th>更新时间</th><th style="width:200px;">操作</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>问答系统提示词</b></td><td>v3</td>
+              <td><span class="tag tag-success"><span class="dot"></span>生效</span></td><td>2026-12-08 10:00</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">查看</a> <a href="#" style="color:var(--primary-600);text-decoration:none;">回滚</a> <a href="#" style="color:var(--primary-600);text-decoration:none;">复制</a></td>
+            </tr>
+            <tr>
+              <td><b>问答系统提示词</b></td><td>v2</td>
+              <td><span class="tag tag-pending">历史</span></td><td>2026-12-01 15:30</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">查看</a> <a href="#" style="color:var(--primary-600);text-decoration:none;">发布</a></td>
+            </tr>
+            <tr>
+              <td><b>Agent 系统提示词</b></td><td>v1</td>
+              <td><span class="tag tag-success"><span class="dot"></span>生效</span></td><td>2026-12-03 09:20</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">查看</a> <a href="#" style="color:var(--primary-600);text-decoration:none;">编辑</a></td>
+            </tr>
+            <tr>
+              <td><b>摘要系统提示词</b></td><td>v1</td>
+              <td><span class="tag tag-success"><span class="dot"></span>生效</span></td><td>2026-12-05 14:10</td>
+              <td><a href="#" style="color:var(--primary-600);text-decoration:none;">查看</a> <a href="#" style="color:var(--primary-600);text-decoration:none;">编辑</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>
